@@ -1,0 +1,4312 @@
+{
+ "ABCKABC.us": {
+  "how": "callsign",
+  "src": "KABC-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKAKE.us": {
+  "how": "callsign",
+  "src": "KAKE-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKAMC.us": {
+  "how": "callsign",
+  "src": "KAMC-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKAPP.us": {
+  "how": "callsign",
+  "src": "KCYU-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKATC.us": {
+  "how": "callsign",
+  "src": "KATC-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKATN.us": {
+  "how": "callsign",
+  "src": "KATN-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKATU.us": {
+  "how": "callsign",
+  "src": "KATU-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKATV.us": {
+  "how": "callsign",
+  "src": "KLRT-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKBMY.us": {
+  "how": "callsign",
+  "src": "KBMY-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKCRG.us": {
+  "how": "callsign",
+  "src": "KCRG-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKDNL.us": {
+  "how": "callsign",
+  "src": "KDNL-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKERO.us": {
+  "how": "callsign",
+  "src": "KERO-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKETV.us": {
+  "how": "callsign",
+  "src": "KETV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKEYT.us": {
+  "how": "callsign",
+  "src": "KEYT-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKFSN.us": {
+  "how": "callsign",
+  "src": "KFSN-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKGO.us": {
+  "how": "callsign",
+  "src": "KTVU-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKGTV.us": {
+  "how": "callsign",
+  "src": "KGTV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKGUN.us": {
+  "how": "callsign",
+  "src": "KGUN-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKHBS.us": {
+  "how": "callsign",
+  "src": "KHBS-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKIFI.us": {
+  "how": "callsign",
+  "src": "KIFI-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKIII.us": {
+  "how": "callsign",
+  "src": "KIII-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKITV.us": {
+  "how": "callsign",
+  "src": "KITV-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKIVI.us": {
+  "how": "callsign",
+  "src": "KIVI-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKJUD.us": {
+  "how": "callsign",
+  "src": "KJUD-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKLTV.us": {
+  "how": "callsign",
+  "src": "KLTV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKMBC.us": {
+  "how": "callsign",
+  "src": "KMBC-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKMGH.us": {
+  "how": "callsign",
+  "src": "KMGH-DT.us_locals1",
+  "votes": 3
+ },
+ "ABCKMIZ.us": {
+  "how": "callsign",
+  "src": "KMIZ-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKNXV.us": {
+  "how": "callsign",
+  "src": "KNXV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKOAT.us": {
+  "how": "callsign",
+  "src": "KOAT-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKOCO.us": {
+  "how": "callsign",
+  "src": "KOCO-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKOLO.us": {
+  "how": "callsign",
+  "src": "KOLO-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKOMO.us": {
+  "how": "callsign",
+  "src": "KOMO-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKRDO.us": {
+  "how": "callsign",
+  "src": "KRDO-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKRGV.us": {
+  "how": "callsign",
+  "src": "KRGV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKSAT.us": {
+  "how": "callsign",
+  "src": "KSAT-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKSBWDT2.us": {
+  "how": "callsign",
+  "src": "KSBW-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKSFY.us": {
+  "how": "callsign",
+  "src": "KSFY-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKSPR.us": {
+  "how": "callsign",
+  "src": "KSPR-LD.us_locals1",
+  "votes": 2
+ },
+ "ABCKSTP.us": {
+  "how": "callsign",
+  "src": "KSTP-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKTBS.us": {
+  "how": "callsign",
+  "src": "KTBS-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKTNV.us": {
+  "how": "callsign",
+  "src": "KTNV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKTRK.us": {
+  "how": "callsign",
+  "src": "KTRK-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKTUL.us": {
+  "how": "callsign",
+  "src": "KTUL-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKTVX.us": {
+  "how": "callsign",
+  "src": "KTVX-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCKVIA.us": {
+  "how": "callsign",
+  "src": "KVIA-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKVII.us": {
+  "how": "callsign",
+  "src": "KVII-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKVUE.us": {
+  "how": "callsign",
+  "src": "KVUE-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKXLY.us": {
+  "how": "callsign",
+  "src": "KXLY-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKXTV.us": {
+  "how": "callsign",
+  "src": "KXTV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKXXV.us": {
+  "how": "callsign",
+  "src": "KXXV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCKYUR.us": {
+  "how": "callsign",
+  "src": "KYUR-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWAAY.us": {
+  "how": "callsign",
+  "src": "WAAY-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWATE.us": {
+  "how": "callsign",
+  "src": "WATE-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWATN.us": {
+  "how": "callsign",
+  "src": "WATN-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWBAY.us": {
+  "how": "callsign",
+  "src": "WBAY-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWBMA.us": {
+  "how": "callsign",
+  "src": "WBMA-LD.us_locals1",
+  "votes": 1
+ },
+ "ABCWBND.us": {
+  "how": "callsign",
+  "src": "WBND-LD.us_locals1",
+  "votes": 1
+ },
+ "ABCWBRZ.us": {
+  "how": "callsign",
+  "src": "WBRZ-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWCHS.us": {
+  "how": "callsign",
+  "src": "WCHS-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWCIVDT2.us": {
+  "how": "callsign",
+  "src": "WCIV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWCJB.us": {
+  "how": "callsign",
+  "src": "WCJB-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWCPO.us": {
+  "how": "callsign",
+  "src": "WCPO-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWCVB.us": {
+  "how": "callsign",
+  "src": "WCVB-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWDHN.us": {
+  "how": "callsign",
+  "src": "WDHN-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWDIO.us": {
+  "how": "callsign",
+  "src": "WDIO-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWEAR.us": {
+  "how": "callsign",
+  "src": "WEAR-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWEHT.us": {
+  "how": "callsign",
+  "src": "WEHT-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWEWS.us": {
+  "how": "callsign",
+  "src": "WEWS-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWFAA.us": {
+  "how": "callsign",
+  "src": "WFAA-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWFTS.us": {
+  "how": "callsign",
+  "src": "WFTS-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWFTV.us": {
+  "how": "callsign",
+  "src": "WFTV-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWGGB.us": {
+  "how": "callsign",
+  "src": "WGGB-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWGNO.us": {
+  "how": "callsign",
+  "src": "WGNO-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWHAM.us": {
+  "how": "callsign",
+  "src": "WHAM-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWHAS.us": {
+  "how": "callsign",
+  "src": "WHAS-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWISN.us": {
+  "how": "callsign",
+  "src": "WISN-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWJBF.us": {
+  "how": "callsign",
+  "src": "WJBF-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWJCL.us": {
+  "how": "callsign",
+  "src": "WJCL-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWJLA.us": {
+  "how": "callsign",
+  "src": "WJLA-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWJXX.us": {
+  "how": "callsign",
+  "src": "WJXX-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWKBW.us": {
+  "how": "callsign",
+  "src": "WKBW-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWKEF.us": {
+  "how": "callsign",
+  "src": "WKEF-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWKOW.us": {
+  "how": "callsign",
+  "src": "WKOW-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWKRN.us": {
+  "how": "callsign",
+  "src": "WKRN-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWLNE.us": {
+  "how": "callsign",
+  "src": "WLNE-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWLOS.us": {
+  "how": "callsign",
+  "src": "WLOS-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWLOX.us": {
+  "how": "callsign",
+  "src": "WLOX-DT.us_locals1",
+  "votes": 3
+ },
+ "ABCWLS.us": {
+  "how": "callsign",
+  "src": "WLS-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWMAR.us": {
+  "how": "callsign",
+  "src": "WMAR-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWMBB.us": {
+  "how": "callsign",
+  "src": "WMBB-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWMTW.us": {
+  "how": "callsign",
+  "src": "WMTW-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWMUR.us": {
+  "how": "callsign",
+  "src": "WMUR-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWNCF.us": {
+  "how": "callsign",
+  "src": "WNCF-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWNEP.us": {
+  "how": "callsign",
+  "src": "WNEP-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWOHL.us": {
+  "how": "callsign",
+  "src": "WOHL-CD.us_locals1",
+  "votes": 1
+ },
+ "ABCWOLO.us": {
+  "how": "callsign",
+  "src": "WOLO-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWOTV.us": {
+  "how": "callsign",
+  "src": "WOTV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWPBF.us": {
+  "how": "callsign",
+  "src": "WPBF-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWPVI.us": {
+  "how": "callsign",
+  "src": "WPVI-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWQAD.us": {
+  "how": "callsign",
+  "src": "WQAD-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWRIC.us": {
+  "how": "callsign",
+  "src": "WRIC-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWRTV.us": {
+  "how": "callsign",
+  "src": "WRTV-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWSB.us": {
+  "how": "callsign",
+  "src": "WSB-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWSIL.us": {
+  "how": "callsign",
+  "src": "WSIL-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWSOC.us": {
+  "how": "callsign",
+  "src": "WSOC-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWSYR.us": {
+  "how": "callsign",
+  "src": "WSYR-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWSYX.us": {
+  "how": "callsign",
+  "src": "WSYX-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWTAE.us": {
+  "how": "callsign",
+  "src": "WTAE-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWTEN.us": {
+  "how": "callsign",
+  "src": "WTEN-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWTNH.us": {
+  "how": "callsign",
+  "src": "WTNH-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWTVC.us": {
+  "how": "callsign",
+  "src": "WTVC-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWTVD.us": {
+  "how": "callsign",
+  "src": "WTVD-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWTVG.us": {
+  "how": "callsign",
+  "src": "WTVG-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWTVM.us": {
+  "how": "callsign",
+  "src": "WTVM-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWTVQ.us": {
+  "how": "callsign",
+  "src": "WTVQ-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWTXL.us": {
+  "how": "callsign",
+  "src": "WTXL-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWVEC.us": {
+  "how": "callsign",
+  "src": "WVEC-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWVII.us": {
+  "how": "callsign",
+  "src": "WVII-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWWAY.us": {
+  "how": "callsign",
+  "src": "WWAY-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWWSB.us": {
+  "how": "callsign",
+  "src": "WWSB-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWXLV.us": {
+  "how": "callsign",
+  "src": "WXLV-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWXYZ.us": {
+  "how": "callsign",
+  "src": "WXYZ-DT.us_locals1",
+  "votes": 2
+ },
+ "ABCWZVN.us": {
+  "how": "callsign",
+  "src": "WZVN-DT.us_locals1",
+  "votes": 1
+ },
+ "ABCWZZM.us": {
+  "how": "callsign",
+  "src": "WZZM-DT.us_locals1",
+  "votes": 1
+ },
+ "AMC": {
+  "how": "exact",
+  "src": "AMC.HD.us2",
+  "votes": 1
+ },
+ "ArizonaCardinals.nfl": {
+  "how": "exact",
+  "src": "NFL-ArizonaCardinals.us",
+  "votes": 1
+ },
+ "ArizonaDiamondbacks.mlb": {
+  "how": "exact",
+  "src": "MLB-ArizonaDiamondbacks.us",
+  "votes": 1
+ },
+ "AtlantaBraves.mlb": {
+  "how": "exact",
+  "src": "MLB-AtlantaBraves.us",
+  "votes": 1
+ },
+ "AtlantaFalcons.nfl": {
+  "how": "exact",
+  "src": "NFL-AtlantaFalcons.us",
+  "votes": 1
+ },
+ "BaltimoreOrioles.mlb": {
+  "how": "exact",
+  "src": "MLB-BaltimoreOrioles.us",
+  "votes": 1
+ },
+ "BaltimoreRavens.nfl": {
+  "how": "exact",
+  "src": "NFL-BaltimoreRavens.us",
+  "votes": 1
+ },
+ "BostonRedSox.mlb": {
+  "how": "exact",
+  "src": "MLB-BostonRedSox.us",
+  "votes": 1
+ },
+ "BuffaloBills.nfl": {
+  "how": "exact",
+  "src": "NFL-BuffaloBills.us",
+  "votes": 1
+ },
+ "CBS.(KOAM).Pittsburg,.KS.us": {
+  "how": "callsign",
+  "src": "KDKA-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKBAK.us": {
+  "how": "callsign",
+  "src": "KBAK-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKBOI.us": {
+  "how": "callsign",
+  "src": "KBOI-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKCBS.us": {
+  "how": "callsign",
+  "src": "KCBS-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKCCI.us": {
+  "how": "callsign",
+  "src": "KCCI-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKCNC.us": {
+  "how": "callsign",
+  "src": "KCNC-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKCTV.us": {
+  "how": "callsign",
+  "src": "KCTV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKDBC.us": {
+  "how": "callsign",
+  "src": "KDBC-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKDKA.us": {
+  "how": "callsign",
+  "src": "KDKA-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKELO.us": {
+  "how": "callsign",
+  "src": "KELO-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKENS.us": {
+  "how": "callsign",
+  "src": "KENS-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKEYE.us": {
+  "how": "callsign",
+  "src": "KEYE-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKFVS.us": {
+  "how": "callsign",
+  "src": "KFVS-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKGAN.us": {
+  "how": "callsign",
+  "src": "KGAN-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKGBT.us": {
+  "how": "callsign",
+  "src": "KGBT-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKGMB.us": {
+  "how": "callsign",
+  "src": "KGMB-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKGPE.us": {
+  "how": "callsign",
+  "src": "KGPE-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKHOU.us": {
+  "how": "callsign",
+  "src": "KHOU-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKIFIDT2.us": {
+  "how": "callsign",
+  "src": "KIFI-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKIMA.us": {
+  "how": "callsign",
+  "src": "KIMA-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKION.us": {
+  "how": "callsign",
+  "src": "KION-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKIRO.us": {
+  "how": "callsign",
+  "src": "KIRO-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKKTV.us": {
+  "how": "callsign",
+  "src": "KKTV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKLAS.us": {
+  "how": "callsign",
+  "src": "KLAS-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKLBK.us": {
+  "how": "callsign",
+  "src": "KLBK-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKLFY.us": {
+  "how": "callsign",
+  "src": "KLFY-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKMTV.us": {
+  "how": "callsign",
+  "src": "KMTV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKOIN.us": {
+  "how": "callsign",
+  "src": "KOIN-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKOLD.us": {
+  "how": "callsign",
+  "src": "KOLD-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKOLN.us": {
+  "how": "callsign",
+  "src": "KOLN-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKOLR.us": {
+  "how": "callsign",
+  "src": "KOLR-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKOTV.us": {
+  "how": "callsign",
+  "src": "KOTV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKOVR.us": {
+  "how": "callsign",
+  "src": "KOVR-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKPHO.us": {
+  "how": "callsign",
+  "src": "KPHO-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKPIX.us": {
+  "how": "callsign",
+  "src": "KPIX-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKREM.us": {
+  "how": "callsign",
+  "src": "KREM-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKRQE.us": {
+  "how": "callsign",
+  "src": "KRQE-DT.us_locals1",
+  "votes": 3
+ },
+ "CBSKRTV.us": {
+  "how": "callsign",
+  "src": "KRTV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKSLA.us": {
+  "how": "callsign",
+  "src": "KSLA-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKTHV.us": {
+  "how": "callsign",
+  "src": "KTHV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKTVN.us": {
+  "how": "callsign",
+  "src": "KTVN-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKTVT.us": {
+  "how": "callsign",
+  "src": "KTVT-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKTXA.us": {
+  "how": "callsign",
+  "src": "KTXA-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKUTV.us": {
+  "how": "callsign",
+  "src": "KUTV-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKVAL.us": {
+  "how": "callsign",
+  "src": "KVAL-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKWCH.us": {
+  "how": "callsign",
+  "src": "KWCH-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKWTV.us": {
+  "how": "callsign",
+  "src": "KWTV-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSKWTX.us": {
+  "how": "callsign",
+  "src": "KWTX-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKXII.us": {
+  "how": "callsign",
+  "src": "KXII-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKXJB.us": {
+  "how": "callsign",
+  "src": "KXJB-LD.us_locals1",
+  "votes": 1
+ },
+ "CBSKXMC.us": {
+  "how": "callsign",
+  "src": "KXMB-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKYES.us": {
+  "how": "callsign",
+  "src": "KYES-LD.us_locals1",
+  "votes": 1
+ },
+ "CBSKYTX.us": {
+  "how": "callsign",
+  "src": "KYTX-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKYW.us": {
+  "how": "callsign",
+  "src": "KYW-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSKZTV.us": {
+  "how": "callsign",
+  "src": "KZTV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWAFB.us": {
+  "how": "callsign",
+  "src": "WAFB-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWAKA.us": {
+  "how": "callsign",
+  "src": "WAKA-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWANE.us": {
+  "how": "callsign",
+  "src": "WANE-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWBBM.us": {
+  "how": "callsign",
+  "src": "WBBM-DT.us_locals1",
+  "votes": 3
+ },
+ "CBSWBNS.us": {
+  "how": "callsign",
+  "src": "WBNS-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWBTV.us": {
+  "how": "callsign",
+  "src": "WBTV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWBTW.us": {
+  "how": "callsign",
+  "src": "WBTW-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWBZ.us": {
+  "how": "callsign",
+  "src": "WBZ-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWCAX.us": {
+  "how": "callsign",
+  "src": "WCAX-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWCBI.us": {
+  "how": "callsign",
+  "src": "WCBI-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWCCO.us": {
+  "how": "callsign",
+  "src": "WCCO-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWCIA.us": {
+  "how": "callsign",
+  "src": "WCIA-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWCSC.us": {
+  "how": "callsign",
+  "src": "WCSC-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWCTV.us": {
+  "how": "callsign",
+  "src": "WCTV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWDBJ.us": {
+  "how": "callsign",
+  "src": "WDBJ-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWDEF.us": {
+  "how": "callsign",
+  "src": "WDEF-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWECP.us": {
+  "how": "callsign",
+  "src": "WECP-LD.us_locals1",
+  "votes": 1
+ },
+ "CBSWFMY.us": {
+  "how": "callsign",
+  "src": "WFMY-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWFOR.us": {
+  "how": "callsign",
+  "src": "WFOR-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWFRV.us": {
+  "how": "callsign",
+  "src": "WFRV-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWFSB.us": {
+  "how": "callsign",
+  "src": "WFSB-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWGME.us": {
+  "how": "callsign",
+  "src": "WGME-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWHBF.us": {
+  "how": "callsign",
+  "src": "WHBF-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWHIO.us": {
+  "how": "callsign",
+  "src": "WHIO-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWHNT.us": {
+  "how": "callsign",
+  "src": "WHNT-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWIAT.us": {
+  "how": "callsign",
+  "src": "WIAT-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWINK.us": {
+  "how": "callsign",
+  "src": "WINK-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWISC.us": {
+  "how": "callsign",
+  "src": "WISC-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWIVB-EAST.ca": {
+  "how": "callsign",
+  "src": "WIVB-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWIVB.us": {
+  "how": "callsign",
+  "src": "WIVB-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWJAX.us": {
+  "how": "callsign",
+  "src": "WJAX-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWJHL.us": {
+  "how": "callsign",
+  "src": "WJHL-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWJTV.us": {
+  "how": "callsign",
+  "src": "WJTV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWJZ.us": {
+  "how": "callsign",
+  "src": "WJZ-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWKBN.us": {
+  "how": "callsign",
+  "src": "WKBN-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWKBT.us": {
+  "how": "callsign",
+  "src": "WKBT-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWKMG.us": {
+  "how": "callsign",
+  "src": "WKMG-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWKRC.us": {
+  "how": "callsign",
+  "src": "WKRC-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWKRG.us": {
+  "how": "callsign",
+  "src": "WKRG-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWKYT.us": {
+  "how": "callsign",
+  "src": "WKYT-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWLKY.us": {
+  "how": "callsign",
+  "src": "WLKY-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWLNS.us": {
+  "how": "callsign",
+  "src": "WLNS-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWLTX.us": {
+  "how": "callsign",
+  "src": "WLTX-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWMBD.us": {
+  "how": "callsign",
+  "src": "WMBD-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWNCN.us": {
+  "how": "callsign",
+  "src": "WNCN-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWNCT.us": {
+  "how": "callsign",
+  "src": "WNCT-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWNEM.us": {
+  "how": "callsign",
+  "src": "WNEM-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWOIO.us": {
+  "how": "callsign",
+  "src": "WOIO-DT.us_locals1",
+  "votes": 4
+ },
+ "CBSWOWK.us": {
+  "how": "callsign",
+  "src": "WOWK-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWPEC.us": {
+  "how": "callsign",
+  "src": "WPEC-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWPRI.us": {
+  "how": "callsign",
+  "src": "WPRI-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWRDW.us": {
+  "how": "callsign",
+  "src": "WRDW-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWREG.us": {
+  "how": "callsign",
+  "src": "WREG-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWRGB.us": {
+  "how": "callsign",
+  "src": "WRGB-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWROC.us": {
+  "how": "callsign",
+  "src": "WROC-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWSBT.us": {
+  "how": "callsign",
+  "src": "WSBT-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWSHM.us": {
+  "how": "callsign",
+  "src": "WSHM-LD.us_locals1",
+  "votes": 1
+ },
+ "CBSWSPA.us": {
+  "how": "callsign",
+  "src": "WSPA-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWTAJ.us": {
+  "how": "callsign",
+  "src": "WTAJ-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWTKR.us": {
+  "how": "callsign",
+  "src": "WTKR-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWTOC.us": {
+  "how": "callsign",
+  "src": "WTGS-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWTOL.us": {
+  "how": "callsign",
+  "src": "WTOL-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWTSP.us": {
+  "how": "callsign",
+  "src": "WTSP-DT.us_locals1",
+  "votes": 3
+ },
+ "CBSWTTV.us": {
+  "how": "callsign",
+  "src": "WTTV-DT.us_locals1",
+  "votes": 3
+ },
+ "CBSWTVF.us": {
+  "how": "callsign",
+  "src": "WTVF-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWTVH.us": {
+  "how": "callsign",
+  "src": "WTVH-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWTVR.us": {
+  "how": "callsign",
+  "src": "WTVR-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWUSA.us": {
+  "how": "callsign",
+  "src": "WUSA-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWVLT.us": {
+  "how": "callsign",
+  "src": "WVLT-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWWAYDT2.us": {
+  "how": "callsign",
+  "src": "WWAY-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWWJ.us": {
+  "how": "callsign",
+  "src": "WWJ-DT.us_locals1",
+  "votes": 2
+ },
+ "CBSWWL.us": {
+  "how": "callsign",
+  "src": "WWL-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWWMT.us": {
+  "how": "callsign",
+  "src": "WWMT-DT.us_locals1",
+  "votes": 3
+ },
+ "CBSWWTV.us": {
+  "how": "callsign",
+  "src": "WWTV-DT.us_locals1",
+  "votes": 1
+ },
+ "CBSWYOU.us": {
+  "how": "callsign",
+  "src": "WYOU-DT.us_locals1",
+  "votes": 2
+ },
+ "CW+.(KBZK2).Bozeman,.MT.us": {
+  "how": "callsign",
+  "src": "KBZK-DT.us_locals1",
+  "votes": 1
+ },
+ "CW58WNAB.us": {
+  "how": "callsign",
+  "src": "WNAB-DT.us_locals1",
+  "votes": 1
+ },
+ "CWKDAF.us": {
+  "how": "callsign",
+  "src": "KDAF-DT.us_locals1",
+  "votes": 2
+ },
+ "CWKIAH.us": {
+  "how": "callsign",
+  "src": "KIAH-DT.us_locals1",
+  "votes": 1
+ },
+ "CWKOCB.us": {
+  "how": "callsign",
+  "src": "KOCB-DT.us_locals1",
+  "votes": 1
+ },
+ "CWWCWF.us": {
+  "how": "callsign",
+  "src": "WCWF-DT.us_locals1",
+  "votes": 1
+ },
+ "CWWDCW.us": {
+  "how": "callsign",
+  "src": "WDCW-DT.us_locals1",
+  "votes": 1
+ },
+ "CWWKBD.us": {
+  "how": "callsign",
+  "src": "WKBD-DT.us_locals1",
+  "votes": 1
+ },
+ "CWWNUV.us": {
+  "how": "callsign",
+  "src": "WNUV-DT.us_locals1",
+  "votes": 1
+ },
+ "CWWPSG.us": {
+  "how": "callsign",
+  "src": "WPSG-DT.us_locals1",
+  "votes": 1
+ },
+ "CWWUCW.us": {
+  "how": "callsign",
+  "src": "WUCW-DT.us_locals1",
+  "votes": 1
+ },
+ "CWWUPA.us": {
+  "how": "callsign",
+  "src": "WUPA-DT.us_locals1",
+  "votes": 1
+ },
+ "CWWWHO.us": {
+  "how": "callsign",
+  "src": "WWHO-DT.us_locals1",
+  "votes": 1
+ },
+ "CarolinaPanthers.nfl": {
+  "how": "exact",
+  "src": "NFL-CarolinaPanthers.us",
+  "votes": 1
+ },
+ "ChicagoBears.nfl": {
+  "how": "exact",
+  "src": "NFL-ChicagoBears.us",
+  "votes": 1
+ },
+ "ChicagoCubs.mlb": {
+  "how": "exact",
+  "src": "MLB-ChicagoCubs.us",
+  "votes": 1
+ },
+ "ChicagoWhiteSox.mlb": {
+  "how": "exact",
+  "src": "MLB-ChicagoWhiteSox.us",
+  "votes": 1
+ },
+ "CincinnatiBengals.nfl": {
+  "how": "exact",
+  "src": "NFL-CincinnatiBengals.us",
+  "votes": 1
+ },
+ "CincinnatiReds.mlb": {
+  "how": "exact",
+  "src": "MLB-CincinnatiReds.us",
+  "votes": 1
+ },
+ "ClevelandBrowns.nfl": {
+  "how": "exact",
+  "src": "NFL-ClevelandBrowns.us",
+  "votes": 1
+ },
+ "ClevelandGuardians.mlb": {
+  "how": "exact",
+  "src": "MLB-ClevelandGuardians.us",
+  "votes": 1
+ },
+ "ColoradoRockies.mlb": {
+  "how": "exact",
+  "src": "MLB-ColoradoRockies.us",
+  "votes": 1
+ },
+ "DallasCowboys.nfl": {
+  "how": "exact",
+  "src": "NFL-DallasCowboys.us",
+  "votes": 1
+ },
+ "DenverBroncos.nfl": {
+  "how": "exact",
+  "src": "NFL-DenverBroncos.us",
+  "votes": 1
+ },
+ "DetroitLions.nfl": {
+  "how": "exact",
+  "src": "NFL-DetroitLions.us",
+  "votes": 1
+ },
+ "DetroitTigers.mlb": {
+  "how": "exact",
+  "src": "MLB-DetroitTigers.us",
+  "votes": 1
+ },
+ "FOX.(WGEM-TV3).Quincy,.IL.us": {
+  "how": "callsign",
+  "src": "WAGM-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKABB.us": {
+  "how": "callsign",
+  "src": "KABB-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKADN.us": {
+  "how": "callsign",
+  "src": "KADN-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKAYU.us": {
+  "how": "callsign",
+  "src": "KAYU-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKBFX.us": {
+  "how": "callsign",
+  "src": "KBFX-CD.us_locals1",
+  "votes": 1
+ },
+ "FOXKBSI.us": {
+  "how": "callsign",
+  "src": "KBSI-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKBVU.us": {
+  "how": "callsign",
+  "src": "KBVU-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKCBA.us": {
+  "how": "callsign",
+  "src": "KCBA-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKCIT.us": {
+  "how": "callsign",
+  "src": "KCIT-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKCPQ.us": {
+  "how": "callsign",
+  "src": "KCPQ-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKDFW.us": {
+  "how": "callsign",
+  "src": "KDFW-DT.us_locals1",
+  "votes": 3
+ },
+ "FOXKDVR.us": {
+  "how": "callsign",
+  "src": "KDVR-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKFBBDT2.us": {
+  "how": "callsign",
+  "src": "KFBB-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKFOX.us": {
+  "how": "callsign",
+  "src": "KFOX-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKFXK.us": {
+  "how": "callsign",
+  "src": "KFXK-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKFXV.us": {
+  "how": "callsign",
+  "src": "KFXV-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKFYRDT2.us": {
+  "how": "callsign",
+  "src": "KFYR-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKGANDT2.us": {
+  "how": "callsign",
+  "src": "KFXA-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKHON.us": {
+  "how": "callsign",
+  "src": "KHON-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKICU.us": {
+  "how": "callsign",
+  "src": "KICU-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKJTV.us": {
+  "how": "callsign",
+  "src": "KJTV-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKKFX.us": {
+  "how": "callsign",
+  "src": "KKFX-CD.us_locals1",
+  "votes": 1
+ },
+ "FOXKLJB.us": {
+  "how": "callsign",
+  "src": "KLJB-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKLSR.us": {
+  "how": "callsign",
+  "src": "KLSR-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKMSB.us": {
+  "how": "callsign",
+  "src": "KMSB-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKMSP.us": {
+  "how": "callsign",
+  "src": "KMSP-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKMSS.us": {
+  "how": "callsign",
+  "src": "KMSS-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKMVU.us": {
+  "how": "callsign",
+  "src": "KMVU-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKNIN.us": {
+  "how": "callsign",
+  "src": "KNIN-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKOKH.us": {
+  "how": "callsign",
+  "src": "KOKH-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKOKI.us": {
+  "how": "callsign",
+  "src": "KOKI-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKPTM.us": {
+  "how": "callsign",
+  "src": "KPTM-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKPTV.us": {
+  "how": "callsign",
+  "src": "KPTV-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKRBK.us": {
+  "how": "callsign",
+  "src": "KRBK-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKRIV.us": {
+  "how": "callsign",
+  "src": "KRIV-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKRQEDT2.us": {
+  "how": "callsign",
+  "src": "KRQE-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKRXI.us": {
+  "how": "callsign",
+  "src": "KRXI-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKSAS.us": {
+  "how": "callsign",
+  "src": "KSAS-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKSAZ.us": {
+  "how": "callsign",
+  "src": "KSAZ-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKSCC.us": {
+  "how": "callsign",
+  "src": "KSCC-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKSTU.us": {
+  "how": "callsign",
+  "src": "KSTU-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKSWB.us": {
+  "how": "callsign",
+  "src": "KSWB-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKTBY.us": {
+  "how": "callsign",
+  "src": "KTBY-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKTTV.us": {
+  "how": "callsign",
+  "src": "KTTV-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKTVI.us": {
+  "how": "callsign",
+  "src": "KTVI-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXKTVU.us": {
+  "how": "callsign",
+  "src": "KTVU-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKTXL.us": {
+  "how": "callsign",
+  "src": "KTXL-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKVHP.us": {
+  "how": "callsign",
+  "src": "KVHP-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKVRR.us": {
+  "how": "callsign",
+  "src": "KVRR-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKVVU.us": {
+  "how": "callsign",
+  "src": "KVVU-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKWKT.us": {
+  "how": "callsign",
+  "src": "KWKT-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKXRM.us": {
+  "how": "callsign",
+  "src": "KXRM-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXKXVA.us": {
+  "how": "callsign",
+  "src": "KXVA-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWACH.us": {
+  "how": "callsign",
+  "src": "WACH-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWAGA.us": {
+  "how": "callsign",
+  "src": "WAGA-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWALA.us": {
+  "how": "callsign",
+  "src": "WALA-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWBFF.us": {
+  "how": "callsign",
+  "src": "WBFF-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWBRC.us": {
+  "how": "callsign",
+  "src": "WBRC-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWCAVDT2.us": {
+  "how": "callsign",
+  "src": "WCAV-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWCOV.us": {
+  "how": "callsign",
+  "src": "WCOV-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWDAF.us": {
+  "how": "callsign",
+  "src": "WDAF-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWDBD.us": {
+  "how": "callsign",
+  "src": "WDBD-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWDKY.us": {
+  "how": "callsign",
+  "src": "WDKY-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWDRB.us": {
+  "how": "callsign",
+  "src": "WDRB-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWFFF.us": {
+  "how": "callsign",
+  "src": "WFFF-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWFFT.us": {
+  "how": "callsign",
+  "src": "WFFT-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWFLD.us": {
+  "how": "callsign",
+  "src": "WFLD-DT.us_locals1",
+  "votes": 3
+ },
+ "FOXWFLX.us": {
+  "how": "callsign",
+  "src": "WFLX-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWFOX.us": {
+  "how": "callsign",
+  "src": "WFOX-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWFTX.us": {
+  "how": "callsign",
+  "src": "WFTX-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWFXB.us": {
+  "how": "callsign",
+  "src": "WFXB-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWFXG.us": {
+  "how": "callsign",
+  "src": "WFXG-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWFXL.us": {
+  "how": "callsign",
+  "src": "WFXL-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWFXR.us": {
+  "how": "callsign",
+  "src": "WFXR-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWFXT.us": {
+  "how": "callsign",
+  "src": "WFXT-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWGGBDT2.us": {
+  "how": "callsign",
+  "src": "WGGB-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWGHP.us": {
+  "how": "callsign",
+  "src": "WGHP-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWGMB.us": {
+  "how": "callsign",
+  "src": "WGMB-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWHBQ.us": {
+  "how": "callsign",
+  "src": "WHBQ-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWHNS.us": {
+  "how": "callsign",
+  "src": "WHNS-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWITI.us": {
+  "how": "callsign",
+  "src": "WITI-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWJBK.us": {
+  "how": "callsign",
+  "src": "WJBK-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWJW.us": {
+  "how": "callsign",
+  "src": "WJW-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWJZY.us": {
+  "how": "callsign",
+  "src": "WJZY-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWKEFDT2.us": {
+  "how": "callsign",
+  "src": "WRGT-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWLAX.us": {
+  "how": "callsign",
+  "src": "WLAX-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWLUK.us": {
+  "how": "callsign",
+  "src": "WLUK-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWNAC.us": {
+  "how": "callsign",
+  "src": "WNAC-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWOFL.us": {
+  "how": "callsign",
+  "src": "WOFL-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWOGX.us": {
+  "how": "callsign",
+  "src": "WOGX-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWPFO.us": {
+  "how": "callsign",
+  "src": "WPFO-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWPGH.us": {
+  "how": "callsign",
+  "src": "WPGH-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWPGX.us": {
+  "how": "callsign",
+  "src": "WPGX-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWPMT.us": {
+  "how": "callsign",
+  "src": "WPMT-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWRAZ.us": {
+  "how": "callsign",
+  "src": "WRAZ-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWRLH.us": {
+  "how": "callsign",
+  "src": "WRLH-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWRSP.us": {
+  "how": "callsign",
+  "src": "WRSP-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWSFX.us": {
+  "how": "callsign",
+  "src": "WSFX-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWSVF.us": {
+  "how": "callsign",
+  "src": "WSVF-CD.us_locals1",
+  "votes": 1
+ },
+ "FOXWSVN.us": {
+  "how": "callsign",
+  "src": "WSVN-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWSYM.us": {
+  "how": "callsign",
+  "src": "WSYM-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWSYT.us": {
+  "how": "callsign",
+  "src": "WSYT-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWSYXDT3.us": {
+  "how": "callsign",
+  "src": "WTTE-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWTAT.us": {
+  "how": "callsign",
+  "src": "WTAT-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWTIC.us": {
+  "how": "callsign",
+  "src": "WTIC-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWTNZ.us": {
+  "how": "callsign",
+  "src": "WTNZ-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWTTG.us": {
+  "how": "callsign",
+  "src": "WTTG-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWTVC2.us": {
+  "how": "callsign",
+  "src": "WTVC-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWTVT.us": {
+  "how": "callsign",
+  "src": "WTVT-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWTWCDT2.us": {
+  "how": "callsign",
+  "src": "WTWC-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWTXF.us": {
+  "how": "callsign",
+  "src": "WTXF-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWUPW.us": {
+  "how": "callsign",
+  "src": "WUPW-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWUTV.us": {
+  "how": "callsign",
+  "src": "WUTV-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWVBT.us": {
+  "how": "callsign",
+  "src": "WVBT-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWVFX.us": {
+  "how": "callsign",
+  "src": "WVFX-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWVUE.us": {
+  "how": "callsign",
+  "src": "WVUE-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWWCP.us": {
+  "how": "callsign",
+  "src": "WWCP-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWXIN.us": {
+  "how": "callsign",
+  "src": "WXIN-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWXIX.us": {
+  "how": "callsign",
+  "src": "WXIX-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWXMI.us": {
+  "how": "callsign",
+  "src": "WXMI-DT.us_locals1",
+  "votes": 2
+ },
+ "FOXWXTX.us": {
+  "how": "callsign",
+  "src": "WXTX-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWXXA.us": {
+  "how": "callsign",
+  "src": "WXXA-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWXXV.us": {
+  "how": "callsign",
+  "src": "WXXV-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWYFX.us": {
+  "how": "callsign",
+  "src": "WYFX-LD.us_locals1",
+  "votes": 1
+ },
+ "FOXWYZZ.us": {
+  "how": "callsign",
+  "src": "WYZZ-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWZDX.us": {
+  "how": "callsign",
+  "src": "WZDX-DT.us_locals1",
+  "votes": 1
+ },
+ "FOXWZTV.us": {
+  "how": "callsign",
+  "src": "WZTV-DT.us_locals1",
+  "votes": 2
+ },
+ "FoxKDLTDT2.us": {
+  "how": "callsign",
+  "src": "KTTW-DT.us_locals1",
+  "votes": 1
+ },
+ "FoxKFTA.us": {
+  "how": "callsign",
+  "src": "KFTA-DT.us_locals1",
+  "votes": 2
+ },
+ "FoxWFVX.us": {
+  "how": "callsign",
+  "src": "WFVX-LD.us_locals1",
+  "votes": 1
+ },
+ "GreenBayPackers.nfl": {
+  "how": "exact",
+  "src": "NFL-GreenBayPackers.us",
+  "votes": 1
+ },
+ "HBO.us": {
+  "how": "exact",
+  "src": "HBO.East.us2",
+  "votes": 1
+ },
+ "HoustonAstros.mlb": {
+  "how": "exact",
+  "src": "MLB-HoustonAstros.us",
+  "votes": 1
+ },
+ "HoustonTexans.nfl": {
+  "how": "exact",
+  "src": "NFL-HoustonTexans.us",
+  "votes": 1
+ },
+ "IndianapolisColts.nfl": {
+  "how": "exact",
+  "src": "NFL-IndianapolisColts.us",
+  "votes": 1
+ },
+ "JacksonvilleJaguars.nfl": {
+  "how": "exact",
+  "src": "NFL-JacksonvilleJaguars.us",
+  "votes": 1
+ },
+ "KPIX+KPYX.us": {
+  "how": "callsign",
+  "src": "KPYX-DT.us_locals1",
+  "votes": 1
+ },
+ "KansasCityChiefs.nfl": {
+  "how": "exact",
+  "src": "NFL-KansasCityChiefs.us",
+  "votes": 1
+ },
+ "KansasCityRoyals.mlb": {
+  "how": "exact",
+  "src": "MLB-KansasCityRoyals.us",
+  "votes": 1
+ },
+ "LasVegasRaiders.nfl": {
+  "how": "exact",
+  "src": "NFL-LasVegasRaiders.us",
+  "votes": 1
+ },
+ "LosAngelesAngels.mlb": {
+  "how": "exact",
+  "src": "MLB-LosAngelesAngels.us",
+  "votes": 1
+ },
+ "LosAngelesChargers.nfl": {
+  "how": "exact",
+  "src": "NFL-LosAngelesChargers.us",
+  "votes": 1
+ },
+ "LosAngelesDodgers.mlb": {
+  "how": "exact",
+  "src": "MLB-LosAngelesDodgers.us",
+  "votes": 1
+ },
+ "LosAngelesRams.nfl": {
+  "how": "exact",
+  "src": "NFL-LosAngelesRams.us",
+  "votes": 1
+ },
+ "MLBNetwork.us": {
+  "how": "exact",
+  "src": "MLB.Network.HD.us2",
+  "votes": 1
+ },
+ "MNT.(WPHL).Philadelphia,.PA.us": {
+  "how": "callsign",
+  "src": "WPHL-DT.us_locals1",
+  "votes": 1
+ },
+ "MSNBC.us": {
+  "how": "exact",
+  "src": "MSNBC.HD.us2",
+  "votes": 2
+ },
+ "MTV.Classic.uk": {
+  "how": "exact",
+  "src": "MTV.Classic.us2",
+  "votes": 1
+ },
+ "MTV.Live.HD.uk": {
+  "how": "fuzzy",
+  "src": "MTVLIVE.us2",
+  "votes": 1
+ },
+ "MYWPWR.us": {
+  "how": "callsign",
+  "src": "WPWR-DT.us_locals1",
+  "votes": 1
+ },
+ "MYWRBW.us": {
+  "how": "callsign",
+  "src": "WRBW-DT.us_locals1",
+  "votes": 2
+ },
+ "MiamiDolphins.nfl": {
+  "how": "exact",
+  "src": "NFL-MiamiDolphins.us",
+  "votes": 1
+ },
+ "MiamiMarlins.mlb": {
+  "how": "exact",
+  "src": "MLB-MiamiMarlins.us",
+  "votes": 1
+ },
+ "MilwaukeeBrewers.mlb": {
+  "how": "exact",
+  "src": "MLB-MilwaukeeBrewers.us",
+  "votes": 1
+ },
+ "MinnesotaTwins.mlb": {
+  "how": "exact",
+  "src": "MLB-MinnesotaTwins.us",
+  "votes": 1
+ },
+ "MinnesotaVikings.nfl": {
+  "how": "exact",
+  "src": "NFL-MinnesotaVikings.us",
+  "votes": 1
+ },
+ "MyNetKMYU.us": {
+  "how": "callsign",
+  "src": "KMYU-DT.us_locals1",
+  "votes": 2
+ },
+ "MyNetKTXH.us": {
+  "how": "callsign",
+  "src": "KTXH-DT.us_locals1",
+  "votes": 1
+ },
+ "NBC.(KBMT-DT2).Beaumont,.TX.us": {
+  "how": "callsign",
+  "src": "KBMT-DT.us_locals1",
+  "votes": 1
+ },
+ "NBC.(KGNS).Laredo,.TX.us": {
+  "how": "callsign",
+  "src": "KGNS-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKAGS.us": {
+  "how": "callsign",
+  "src": "KAGS-LD.us_locals1",
+  "votes": 1
+ },
+ "NBCKAITDT2.us": {
+  "how": "callsign",
+  "src": "KAIT-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKALB.us": {
+  "how": "callsign",
+  "src": "KALB-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKARE.us": {
+  "how": "callsign",
+  "src": "KARE-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKARK.us": {
+  "how": "callsign",
+  "src": "KARK-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKATH.us": {
+  "how": "callsign",
+  "src": "KATH-LD.us_locals1",
+  "votes": 1
+ },
+ "NBCKBJR.us": {
+  "how": "callsign",
+  "src": "KBJR-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKCBD.us": {
+  "how": "callsign",
+  "src": "KCBD-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKCEN.us": {
+  "how": "callsign",
+  "src": "KCEN-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKCRA.us": {
+  "how": "callsign",
+  "src": "KCRA-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKCWY.us": {
+  "how": "callsign",
+  "src": "KCWY-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKDLT.us": {
+  "how": "callsign",
+  "src": "KDLT-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKECI.us": {
+  "how": "callsign",
+  "src": "KECI-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKETK.us": {
+  "how": "callsign",
+  "src": "KETK-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKFDX.us": {
+  "how": "callsign",
+  "src": "KFDX-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKFOR.us": {
+  "how": "callsign",
+  "src": "KFOR-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKFYR.us": {
+  "how": "callsign",
+  "src": "KFYR-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKGET.us": {
+  "how": "callsign",
+  "src": "KGET-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKGW8.us": {
+  "how": "callsign",
+  "src": "KGW-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKHNL.us": {
+  "how": "callsign",
+  "src": "KHNL-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKHQ.us": {
+  "how": "callsign",
+  "src": "KHQ-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKIEM.us": {
+  "how": "callsign",
+  "src": "KIEM-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKING.us": {
+  "how": "callsign",
+  "src": "KING-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKJRH.us": {
+  "how": "callsign",
+  "src": "KJRH-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKKCO.us": {
+  "how": "callsign",
+  "src": "KKCO-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKLAF.us": {
+  "how": "callsign",
+  "src": "KLAF-LD.us_locals1",
+  "votes": 1
+ },
+ "NBCKMIR.us": {
+  "how": "callsign",
+  "src": "KMIR-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKMOL.us": {
+  "how": "callsign",
+  "src": "KMOL-LD.us_locals1",
+  "votes": 1
+ },
+ "NBCKMTR.us": {
+  "how": "callsign",
+  "src": "KMTR-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKNBC.us": {
+  "how": "callsign",
+  "src": "KNBC-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKNBN.us": {
+  "how": "callsign",
+  "src": "KNBN-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKNDO.us": {
+  "how": "callsign",
+  "src": "KNDO-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKNOP.us": {
+  "how": "callsign",
+  "src": "KNOP-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKNTV.us": {
+  "how": "callsign",
+  "src": "KNTV-DT.us_locals1",
+  "votes": 3
+ },
+ "NBCKNVN.us": {
+  "how": "callsign",
+  "src": "KNVN-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKNWA.us": {
+  "how": "callsign",
+  "src": "KNWA-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKOAA.us": {
+  "how": "callsign",
+  "src": "KOAA-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKOB.us": {
+  "how": "callsign",
+  "src": "KOB-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKOBI.us": {
+  "how": "callsign",
+  "src": "KOBI-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKOMU.us": {
+  "how": "callsign",
+  "src": "KOMU-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKPLC.us": {
+  "how": "callsign",
+  "src": "WAVE-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKPNX.us": {
+  "how": "callsign",
+  "src": "KPNX-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKPRC.us": {
+  "how": "callsign",
+  "src": "KPRC-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKPVI.us": {
+  "how": "callsign",
+  "src": "KPVI-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKRBC.us": {
+  "how": "callsign",
+  "src": "KRBC-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKRIS.us": {
+  "how": "callsign",
+  "src": "KRIS-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKRNV.us": {
+  "how": "callsign",
+  "src": "KRNV-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKSAN.us": {
+  "how": "callsign",
+  "src": "KIDY-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKSBW.us": {
+  "how": "callsign",
+  "src": "KSBW-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKSDK.us": {
+  "how": "callsign",
+  "src": "KSDK-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKSEE.us": {
+  "how": "callsign",
+  "src": "KSEE-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKSHB.us": {
+  "how": "callsign",
+  "src": "KSHB-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKSL.us": {
+  "how": "callsign",
+  "src": "KSL-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKSNB.us": {
+  "how": "callsign",
+  "src": "KSNB-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKSNF.us": {
+  "how": "callsign",
+  "src": "KSNF-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKSNT.us": {
+  "how": "callsign",
+  "src": "KSNT-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKSNV.us": {
+  "how": "callsign",
+  "src": "KSNV-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKSNW.us": {
+  "how": "callsign",
+  "src": "KSNW-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKTAL.us": {
+  "how": "callsign",
+  "src": "KTAL-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKTEN.us": {
+  "how": "callsign",
+  "src": "KTEN-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKTFT.us": {
+  "how": "callsign",
+  "src": "KTFT-LD.us_locals1",
+  "votes": 1
+ },
+ "NBCKTGF.us": {
+  "how": "callsign",
+  "src": "KTGF-LD.us_locals1",
+  "votes": 1
+ },
+ "NBCKTIV.us": {
+  "how": "callsign",
+  "src": "KTIV-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKTSM.us": {
+  "how": "callsign",
+  "src": "KTSM-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKTTC.us": {
+  "how": "callsign",
+  "src": "KTTC-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKTUU.us": {
+  "how": "callsign",
+  "src": "KTUU-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKTVB.us": {
+  "how": "callsign",
+  "src": "KTVB-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKTVE.us": {
+  "how": "callsign",
+  "src": "KTVE-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKTVF.us": {
+  "how": "callsign",
+  "src": "KTVF-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKTVH.us": {
+  "how": "callsign",
+  "src": "KTVH-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKTVM.us": {
+  "how": "callsign",
+  "src": "KTVM-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKTVZ.us": {
+  "how": "callsign",
+  "src": "KTVZ-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKULR.us": {
+  "how": "callsign",
+  "src": "KULR-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKUSA.us": {
+  "how": "callsign",
+  "src": "KUSA-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKVEO.us": {
+  "how": "callsign",
+  "src": "KVEO-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKVLY.us": {
+  "how": "callsign",
+  "src": "KVLY-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKVOA.us": {
+  "how": "callsign",
+  "src": "KVOA-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKWES.us": {
+  "how": "callsign",
+  "src": "KWES-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKWQC.us": {
+  "how": "callsign",
+  "src": "KWQC-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKWWL.us": {
+  "how": "callsign",
+  "src": "KWWL-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKXAN.us": {
+  "how": "callsign",
+  "src": "KXAN-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCKXAS.us": {
+  "how": "callsign",
+  "src": "KXAS-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCKYTV.us": {
+  "how": "callsign",
+  "src": "KYTV-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWAFF.us": {
+  "how": "callsign",
+  "src": "WAFF-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWAGT.us": {
+  "how": "callsign",
+  "src": "WAGT-CD.us_locals1",
+  "votes": 1
+ },
+ "NBCWALB.us": {
+  "how": "callsign",
+  "src": "WALB-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWAND.us": {
+  "how": "callsign",
+  "src": "WAND-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWAVY.us": {
+  "how": "callsign",
+  "src": "WAVY-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWBAL.us": {
+  "how": "callsign",
+  "src": "WBAL-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWBBH.us": {
+  "how": "callsign",
+  "src": "WBBH-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWBGH.us": {
+  "how": "callsign",
+  "src": "WBGH-CD.us_locals1",
+  "votes": 1
+ },
+ "NBCWBIR.us": {
+  "how": "callsign",
+  "src": "WBIR-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWBOY.us": {
+  "how": "callsign",
+  "src": "WBOY-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWBRE.us": {
+  "how": "callsign",
+  "src": "WBRE-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWBTS.us": {
+  "how": "callsign",
+  "src": "WBTS-CD.us_locals1",
+  "votes": 2
+ },
+ "NBCWCAU.us": {
+  "how": "callsign",
+  "src": "WCAU-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWCBD.us": {
+  "how": "callsign",
+  "src": "WCBD-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWCMH.us": {
+  "how": "callsign",
+  "src": "WCMH-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWCNC.us": {
+  "how": "callsign",
+  "src": "WCNC-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWCSH.us": {
+  "how": "callsign",
+  "src": "WCSH-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWCYB.us": {
+  "how": "callsign",
+  "src": "WCYB-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWDAM.us": {
+  "how": "callsign",
+  "src": "WDAM-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWDIV.us": {
+  "how": "callsign",
+  "src": "WDIV-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWDSU.us": {
+  "how": "callsign",
+  "src": "WDSU-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWDTN.us": {
+  "how": "callsign",
+  "src": "WDTN-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWEAU.us": {
+  "how": "callsign",
+  "src": "WEAU-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWECT.us": {
+  "how": "callsign",
+  "src": "WECT-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWEEK.us": {
+  "how": "callsign",
+  "src": "WEEK-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWESH.us": {
+  "how": "callsign",
+  "src": "WESH-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWETM.us": {
+  "how": "callsign",
+  "src": "WETM-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWEYI.us": {
+  "how": "callsign",
+  "src": "WEYI-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWFIE.us": {
+  "how": "callsign",
+  "src": "WFIE-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWFLA.us": {
+  "how": "callsign",
+  "src": "WFLA-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWFMJ.us": {
+  "how": "callsign",
+  "src": "WFMJ-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWGAL.us": {
+  "how": "callsign",
+  "src": "WGAL-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWGBA.us": {
+  "how": "callsign",
+  "src": "WGBA-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWGEM.us": {
+  "how": "callsign",
+  "src": "WGEM-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWGRZ.us": {
+  "how": "callsign",
+  "src": "WGRZ-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWHEC.us": {
+  "how": "callsign",
+  "src": "WHEC-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWHIZ.us": {
+  "how": "callsign",
+  "src": "WHIZ-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWHO.us": {
+  "how": "callsign",
+  "src": "WHO-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWICU.us": {
+  "how": "callsign",
+  "src": "WICU-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWILX.us": {
+  "how": "callsign",
+  "src": "WILX-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWIS.us": {
+  "how": "callsign",
+  "src": "WIS-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWITN.us": {
+  "how": "callsign",
+  "src": "WITN-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWJAC.us": {
+  "how": "callsign",
+  "src": "WJAC-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWJAR.us": {
+  "how": "callsign",
+  "src": "WJAR-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWJFW.us": {
+  "how": "callsign",
+  "src": "WJFW-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWJHG.us": {
+  "how": "callsign",
+  "src": "WJHG-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWKTV.us": {
+  "how": "callsign",
+  "src": "WKTV-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWKYC.us": {
+  "how": "callsign",
+  "src": "WKYC-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWLBT.us": {
+  "how": "callsign",
+  "src": "WLBT-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWLEX.us": {
+  "how": "callsign",
+  "src": "WLEX-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWLIO.us": {
+  "how": "callsign",
+  "src": "WLIO-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWLTZ.us": {
+  "how": "callsign",
+  "src": "WLTZ-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWLUC.us": {
+  "how": "callsign",
+  "src": "WLUC-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWLWT.us": {
+  "how": "callsign",
+  "src": "WLWT-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWMAQ.us": {
+  "how": "callsign",
+  "src": "WMAQ-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWMC.us": {
+  "how": "callsign",
+  "src": "WMC-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWMTV.us": {
+  "how": "callsign",
+  "src": "WMTV-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWNBD.us": {
+  "how": "callsign",
+  "src": "WNBD-LD.us_locals1",
+  "votes": 1
+ },
+ "NBCWNBW.us": {
+  "how": "callsign",
+  "src": "WNBW-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWNDU.us": {
+  "how": "callsign",
+  "src": "WNDU-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWNKY.us": {
+  "how": "callsign",
+  "src": "WNKY-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWNWO.us": {
+  "how": "callsign",
+  "src": "WNWO-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWNYT.us": {
+  "how": "callsign",
+  "src": "WNYT-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWOAI.us": {
+  "how": "callsign",
+  "src": "WOAI-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWOOD.us": {
+  "how": "callsign",
+  "src": "WOOD-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWOWT.us": {
+  "how": "callsign",
+  "src": "WOWT-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWPBN.us": {
+  "how": "callsign",
+  "src": "WPBN-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWPMI.us": {
+  "how": "callsign",
+  "src": "WPMI-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWPSD.us": {
+  "how": "callsign",
+  "src": "WPSD-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWPTADT2.us": {
+  "how": "callsign",
+  "src": "WPTA-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWPTV.us": {
+  "how": "callsign",
+  "src": "WPTV-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWPTZ.us": {
+  "how": "callsign",
+  "src": "WPTZ-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWPXI.us": {
+  "how": "callsign",
+  "src": "WPXI-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWRAL.us": {
+  "how": "callsign",
+  "src": "WRAL-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWRC.us": {
+  "how": "callsign",
+  "src": "WRC-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWRCB.us": {
+  "how": "callsign",
+  "src": "WRCB-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWRDE.us": {
+  "how": "callsign",
+  "src": "WRDE-LD.us_locals1",
+  "votes": 1
+ },
+ "NBCWREX.us": {
+  "how": "callsign",
+  "src": "WREX-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWRGX.us": {
+  "how": "callsign",
+  "src": "WRGX-LD.us_locals1",
+  "votes": 1
+ },
+ "NBCWSAV.us": {
+  "how": "callsign",
+  "src": "WSAV-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWSAZ.us": {
+  "how": "callsign",
+  "src": "WSAZ-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWSFA.us": {
+  "how": "callsign",
+  "src": "WSFA-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWSLS.us": {
+  "how": "callsign",
+  "src": "WSLS-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWSMV.us": {
+  "how": "callsign",
+  "src": "WSMV-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWSTM.us": {
+  "how": "callsign",
+  "src": "WSTM-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWTAP.us": {
+  "how": "callsign",
+  "src": "WTAP-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWTHR.us": {
+  "how": "callsign",
+  "src": "WTHR-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWTLV.us": {
+  "how": "callsign",
+  "src": "WTLV-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWTMJ.us": {
+  "how": "callsign",
+  "src": "WTMJ-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWTOV.us": {
+  "how": "callsign",
+  "src": "WTOV-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWTVA.us": {
+  "how": "callsign",
+  "src": "WTVA-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWTVJ.us": {
+  "how": "callsign",
+  "src": "WTVJ-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWTWC.us": {
+  "how": "callsign",
+  "src": "WTWC-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWTWO.us": {
+  "how": "callsign",
+  "src": "WTWO-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWVIR.us": {
+  "how": "callsign",
+  "src": "WVIR-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWVIT.us": {
+  "how": "callsign",
+  "src": "WVIT-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWVLA.us": {
+  "how": "callsign",
+  "src": "WVLA-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWVNC.us": {
+  "how": "callsign",
+  "src": "WVNC-LD.us_locals1",
+  "votes": 1
+ },
+ "NBCWVVA.us": {
+  "how": "callsign",
+  "src": "WVVA-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWWBT.us": {
+  "how": "callsign",
+  "src": "WWBT-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWWLP.us": {
+  "how": "callsign",
+  "src": "WWLP-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWXIA.us": {
+  "how": "callsign",
+  "src": "WXIA-DT.us_locals1",
+  "votes": 2
+ },
+ "NBCWXII.us": {
+  "how": "callsign",
+  "src": "WXII-DT.us_locals1",
+  "votes": 1
+ },
+ "NBCWYFF.us": {
+  "how": "callsign",
+  "src": "WYFF-DT.us_locals1",
+  "votes": 1
+ },
+ "NewEnglandPatriots.nfl": {
+  "how": "exact",
+  "src": "NFL-NewEnglandPatriots.us",
+  "votes": 1
+ },
+ "NewOrleansSaints.nfl": {
+  "how": "exact",
+  "src": "NFL-NewOrleansSaints.us",
+  "votes": 1
+ },
+ "NewYorkGiants.nfl": {
+  "how": "exact",
+  "src": "NFL-NewYorkGiants.us",
+  "votes": 1
+ },
+ "NewYorkJets.nfl": {
+  "how": "exact",
+  "src": "NFL-NewYorkJets.us",
+  "votes": 1
+ },
+ "NewYorkMets.mlb": {
+  "how": "exact",
+  "src": "MLB-NewYorkMets.us",
+  "votes": 1
+ },
+ "NewYorkYankees.mlb": {
+  "how": "exact",
+  "src": "MLB-NewYorkYankees.us",
+  "votes": 1
+ },
+ "OaklandAthletics.mlb": {
+  "how": "callsign",
+  "src": "KTVU-DT.us_locals1",
+  "votes": 1
+ },
+ "PBS.(KBTC).Tacoma,.WA.us": {
+  "how": "callsign",
+  "src": "KCPQ-DT.us_locals1",
+  "votes": 1
+ },
+ "PBSWENH.us": {
+  "how": "callsign",
+  "src": "WENH-DT.us_locals1",
+  "votes": 1
+ },
+ "PeachtreeWPCH.us": {
+  "how": "callsign",
+  "src": "WPCH-DT.us_locals1",
+  "votes": 1
+ },
+ "PhiladelphiaEagles.nfl": {
+  "how": "exact",
+  "src": "NFL-PhiladelphiaEagles.us",
+  "votes": 1
+ },
+ "PhiladelphiaPhillies.mlb": {
+  "how": "exact",
+  "src": "MLB-PhiladelphiaPhillies.us",
+  "votes": 1
+ },
+ "PittsburghPirates.mlb": {
+  "how": "exact",
+  "src": "MLB-PittsburghPirates.us",
+  "votes": 1
+ },
+ "PittsburghSteelers.nfl": {
+  "how": "exact",
+  "src": "NFL-PittsburghSteelers.us",
+  "votes": 1
+ },
+ "SanDiegoPadres.mlb": {
+  "how": "exact",
+  "src": "MLB-SanDiegoPadres.us",
+  "votes": 1
+ },
+ "SanFrancisco49ers.nfl": {
+  "how": "exact",
+  "src": "NFL-SanFrancisco49ers.us",
+  "votes": 1
+ },
+ "SanFranciscoGiants.mlb": {
+  "how": "exact",
+  "src": "MLB-SanFranciscoGiants.us",
+  "votes": 1
+ },
+ "SeattleMariners.mlb": {
+  "how": "exact",
+  "src": "MLB-SeattleMariners.us",
+  "votes": 1
+ },
+ "SeattleSeahawks.nfl": {
+  "how": "exact",
+  "src": "NFL-SeattleSeahawks.us",
+  "votes": 1
+ },
+ "StLouisCardinals.mlb": {
+  "how": "exact",
+  "src": "MLB-St.LouisCardinals.us",
+  "votes": 1
+ },
+ "Syfy.HD.pt": {
+  "how": "exact",
+  "src": "Syfy.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "TV.One.uk": {
+  "how": "exact",
+  "src": "TV.ONE.HD.us2",
+  "votes": 1
+ },
+ "TampaBayBuccaneers.nfl": {
+  "how": "exact",
+  "src": "NFL-TampaBayBuccaneers.us",
+  "votes": 1
+ },
+ "TampaBayRays.mlb": {
+  "how": "exact",
+  "src": "MLB-TampaBayRays.us",
+  "votes": 1
+ },
+ "TelemundoKXTX.us": {
+  "how": "callsign",
+  "src": "KXTX-DT.us_locals1",
+  "votes": 1
+ },
+ "TennesseeTitans.nfl": {
+  "how": "exact",
+  "src": "NFL-TennesseeTitans.us",
+  "votes": 1
+ },
+ "TexasRangers.mlb": {
+  "how": "exact",
+  "src": "MLB-TexasRangers.us",
+  "votes": 1
+ },
+ "TorontoBlueJays.mlb": {
+  "how": "exact",
+  "src": "MLB-TorontoBlueJays.us",
+  "votes": 1
+ },
+ "USA.Network.HD.us2": {
+  "how": "exact",
+  "src": "USA.Network.HD.us2",
+  "votes": 2
+ },
+ "WGNWGN9.us": {
+  "how": "callsign",
+  "src": "WGN-DT.us_locals1",
+  "votes": 1
+ },
+ "WLNYWLNY.us": {
+  "how": "callsign",
+  "src": "WLNY-DT.us_locals1",
+  "votes": 2
+ },
+ "WSBK.(TV-38).Boston.us": {
+  "how": "callsign",
+  "src": "WSBK-DT.us_locals1",
+  "votes": 1
+ },
+ "WashingtonCommanders.nfl": {
+  "how": "exact",
+  "src": "NFL-WashingtonCommanders.us",
+  "votes": 1
+ },
+ "WashingtonNationals.mlb": {
+  "how": "exact",
+  "src": "MLB-WashingtonNationals.us",
+  "votes": 1
+ },
+ "abc7losangeles.us": {
+  "how": "callsign",
+  "src": "KTTV-DT.us_locals1",
+  "votes": 1
+ },
+ "abc7newyork.us": {
+  "how": "callsign",
+  "src": "WABC-DT.us_locals1",
+  "votes": 1
+ },
+ "accnetwork.us": {
+  "how": "exact",
+  "src": "ACC.Network.us2",
+  "votes": 3
+ },
+ "accuweather.us": {
+  "how": "exact",
+  "src": "AccuWeather.HD.us2",
+  "votes": 1
+ },
+ "altitudesports.us": {
+  "how": "exact",
+  "src": "Altitude.Sports.us2",
+  "votes": 1
+ },
+ "amc+.us": {
+  "how": "exact",
+  "src": "AMC+.us2",
+  "votes": 2
+ },
+ "amc.ca": {
+  "how": "exact",
+  "src": "AMC.HD.us2",
+  "votes": 2
+ },
+ "amc.pt": {
+  "how": "exact",
+  "src": "AMC.HD.us2",
+  "votes": 1
+ },
+ "americanheroeschannel.ca": {
+  "how": "exact",
+  "src": "American.Heroes.Channel.HD.us2",
+  "votes": 1
+ },
+ "americanheroeschannel.us": {
+  "how": "exact",
+  "src": "American.Heroes.Channel.HD.us2",
+  "votes": 1
+ },
+ "animalplanet.uk": {
+  "how": "exact",
+  "src": "Animal.Planet.HD.us2",
+  "votes": 3
+ },
+ "antennatv.us": {
+  "how": "exact",
+  "src": "Antenna.TV.us2",
+  "votes": 1
+ },
+ "aspire.us": {
+  "how": "exact",
+  "src": "ASPiRE.HD.us2",
+  "votes": 2
+ },
+ "axstv.us": {
+  "how": "exact",
+  "src": "AXS.TV.us2",
+  "votes": 2
+ },
+ "bbcamerica.us": {
+  "how": "exact",
+  "src": "BBC.America.HD.us2",
+  "votes": 2
+ },
+ "bet.ca": {
+  "how": "exact",
+  "src": "BET.HD.us2",
+  "votes": 3
+ },
+ "bether.us": {
+  "how": "exact",
+  "src": "BET.Her.us2",
+  "votes": 4
+ },
+ "betjams.us": {
+  "how": "exact",
+  "src": "BET.Jams.us2",
+  "votes": 2
+ },
+ "betsoul.us": {
+  "how": "exact",
+  "src": "BET.Soul.us2",
+  "votes": 2
+ },
+ "bigtennetwork.us": {
+  "how": "exact",
+  "src": "Big.Ten.Network.HD.us2",
+  "votes": 3
+ },
+ "bloomberg.us": {
+  "how": "exact",
+  "src": "Bloomberg.HD.us2",
+  "votes": 2
+ },
+ "boomerang*.uk": {
+  "how": "exact",
+  "src": "Boomerang.us2",
+  "votes": 1
+ },
+ "boomerang.it": {
+  "how": "exact",
+  "src": "Boomerang.us2",
+  "votes": 1
+ },
+ "boomerang.uk": {
+  "how": "exact",
+  "src": "Boomerang.us2",
+  "votes": 1
+ },
+ "bravo.us": {
+  "how": "exact",
+  "src": "Bravo.HD.us2",
+  "votes": 3
+ },
+ "cartoonnetwork.uk": {
+  "how": "exact",
+  "src": "Cartoon.Network.(Pacific).us2",
+  "votes": 1
+ },
+ "cbs.us": {
+  "how": "callsign",
+  "src": "WBZ-DT.us_locals1",
+  "votes": 1
+ },
+ "cbsnewstexas.us": {
+  "how": "callsign",
+  "src": "WCBS-DT.us_locals1",
+  "votes": 1
+ },
+ "cbssportsgolazonetwork.us": {
+  "how": "exact",
+  "src": "CBS.Sports.Golazo.Network.us2",
+  "votes": 1
+ },
+ "cbssportshq.us": {
+  "how": "exact",
+  "src": "CBS.Sports.HQ.us2",
+  "votes": 1
+ },
+ "cbssportsnetwork.us": {
+  "how": "exact",
+  "src": "CBS.Sports.Network.HD.us2",
+  "votes": 2
+ },
+ "cinemax.us": {
+  "how": "exact",
+  "src": "Cinemax.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "cmt.ca": {
+  "how": "exact",
+  "src": "CMT.HD.us2",
+  "votes": 2
+ },
+ "cmt.us": {
+  "how": "exact",
+  "src": "CMT.HD.us2",
+  "votes": 2
+ },
+ "cnbc.uk": {
+  "how": "exact",
+  "src": "CNBC.HD.us2",
+  "votes": 4
+ },
+ "cnbcworld.us": {
+  "how": "exact",
+  "src": "CNBC.World.us2",
+  "votes": 1
+ },
+ "cnn.uk": {
+  "how": "exact",
+  "src": "CNN.HD.us2",
+  "votes": 4
+ },
+ "cnninternational.de": {
+  "how": "exact",
+  "src": "CNN.HD.us2",
+  "votes": 1
+ },
+ "comedycentral.de": {
+  "how": "exact",
+  "src": "Comedy.Central.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "comedycentral.uk": {
+  "how": "exact",
+  "src": "Comedy.Central.HD.(Pacific).us2",
+  "votes": 4
+ },
+ "comet.us": {
+  "how": "exact",
+  "src": "Comet.us2",
+  "votes": 2
+ },
+ "cookingchannel.us": {
+  "how": "exact",
+  "src": "Cooking.Channel.HD.us2",
+  "votes": 4
+ },
+ "courttv.uk": {
+  "how": "exact",
+  "src": "Court.TV.us2",
+  "votes": 1
+ },
+ "destinationamerica.us": {
+  "how": "exact",
+  "src": "Destination.America.HD.us2",
+  "votes": 3
+ },
+ "discoverychannel.in": {
+  "how": "exact",
+  "src": "Discovery.Channel.HD.us2",
+  "votes": 1
+ },
+ "discoverychannel.uk": {
+  "how": "exact",
+  "src": "Discovery.Channel.HD.us2",
+  "votes": 1
+ },
+ "discoveryfamilychannel.us": {
+  "how": "exact",
+  "src": "Discovery.Family.Channel.HD.us2",
+  "votes": 2
+ },
+ "disneychannel.uk": {
+  "how": "exact",
+  "src": "Disney.Channel.(Pacific).us2",
+  "votes": 2
+ },
+ "disneyjunior.ca": {
+  "how": "exact",
+  "src": "Disney.Junior.HD.us2",
+  "votes": 2
+ },
+ "disneyxd.ca": {
+  "how": "exact",
+  "src": "Disney.XD.HD.(Pacific).us2",
+  "votes": 3
+ },
+ "espn.us": {
+  "how": "exact",
+  "src": "ESPN.HD.us2",
+  "votes": 3
+ },
+ "espndeportes.us": {
+  "how": "exact",
+  "src": "ESPN.Deportes.HD.us2",
+  "votes": 1
+ },
+ "espnnews.us": {
+  "how": "fuzzy",
+  "src": "ESPNEWS.HD.us2",
+  "votes": 1
+ },
+ "foodnetwork.pt": {
+  "how": "exact",
+  "src": "Food.Network.HD.us2",
+  "votes": 2
+ },
+ "foodnetwork.uk": {
+  "how": "exact",
+  "src": "Food.Network.HD.us2",
+  "votes": 1
+ },
+ "fox.ru": {
+  "how": "callsign",
+  "src": "WFXT-DT.us_locals1",
+  "votes": 1
+ },
+ "foxbusiness.ca": {
+  "how": "exact",
+  "src": "Fox.Business.HD.us2",
+  "votes": 1
+ },
+ "foxdeportes.us": {
+  "how": "exact",
+  "src": "Fox.Deportes.HD.us2",
+  "votes": 1
+ },
+ "foxnewschannel.us": {
+  "how": "exact",
+  "src": "Fox.News.Channel.HD.us2",
+  "votes": 2
+ },
+ "foxsoccerplus.us": {
+  "how": "exact",
+  "src": "Fox.Soccer.Plus.HD.us2",
+  "votes": 1
+ },
+ "freeform.us": {
+  "how": "exact",
+  "src": "Freeform.HD.us2",
+  "votes": 2
+ },
+ "fuse.us": {
+  "how": "exact",
+  "src": "Fuse.HD.us2",
+  "votes": 2
+ },
+ "fx.ca": {
+  "how": "exact",
+  "src": "FX.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "fx.us": {
+  "how": "exact",
+  "src": "FX.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "fxx.ca": {
+  "how": "exact",
+  "src": "FXX.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "fxx.us": {
+  "how": "exact",
+  "src": "FXX.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "gameshownetwork.us": {
+  "how": "exact",
+  "src": "Game.Show.Network.HD.us2",
+  "votes": 1
+ },
+ "greatamericanfamily.us": {
+  "how": "exact",
+  "src": "Great.American.Family.HD.us2",
+  "votes": 1
+ },
+ "grit.us": {
+  "how": "exact",
+  "src": "Grit.us2",
+  "votes": 1
+ },
+ "hallmarkchannel.us": {
+  "how": "exact",
+  "src": "Hallmark.Channel.HD.us2",
+  "votes": 2
+ },
+ "hallmarkfamily.us": {
+  "how": "exact",
+  "src": "Hallmark.Family.us2",
+  "votes": 2
+ },
+ "hbo.ca": {
+  "how": "exact",
+  "src": "HBO.East.us2",
+  "votes": 1
+ },
+ "hbo2.us": {
+  "how": "fuzzy",
+  "src": "HBO.East.us2",
+  "votes": 1
+ },
+ "hbocomedy.us": {
+  "how": "exact",
+  "src": "HBO.Comedy.HD.us2",
+  "votes": 1
+ },
+ "hbofamilywest.us": {
+  "how": "exact",
+  "src": "HBO.East.us2",
+  "votes": 1
+ },
+ "hbolatino.us": {
+  "how": "exact",
+  "src": "HBO.Latino.HD.us2",
+  "votes": 1
+ },
+ "hbosignature.us": {
+  "how": "exact",
+  "src": "HBO.Signature.HD.us2",
+  "votes": 1
+ },
+ "hbowest.us": {
+  "how": "exact",
+  "src": "HBO.West.us2",
+  "votes": 1
+ },
+ "hbozone.us": {
+  "how": "exact",
+  "src": "HBO.Zone.HD.us2",
+  "votes": 2
+ },
+ "hdnetmovies.us": {
+  "how": "exact",
+  "src": "HDNet.Movies.us2",
+  "votes": 1
+ },
+ "history.ca": {
+  "how": "exact",
+  "src": "History.HD.us2",
+  "votes": 1
+ },
+ "historychannel.us": {
+  "how": "exact",
+  "src": "History.HD.us2",
+  "votes": 1
+ },
+ "hln.us": {
+  "how": "exact",
+  "src": "HLN.HD.us2",
+  "votes": 4
+ },
+ "ifc.us": {
+  "how": "exact",
+  "src": "IFC.HD.us2",
+  "votes": 3
+ },
+ "insp.us": {
+  "how": "exact",
+  "src": "INSP.HD.us2",
+  "votes": 1
+ },
+ "investigationdiscovery.in": {
+  "how": "exact",
+  "src": "Investigation.Discovery.HD.us2",
+  "votes": 1
+ },
+ "investigationdiscovery.uk": {
+  "how": "exact",
+  "src": "Investigation.Discovery.HD.us2",
+  "votes": 1
+ },
+ "ionlosangeles.us": {
+  "how": "callsign",
+  "src": "KCAL-DT.us_locals1",
+  "votes": 1
+ },
+ "justicecentral.us": {
+  "how": "exact",
+  "src": "Justice.Central.HD.us2",
+  "votes": 2
+ },
+ "ktlalosangeles.us": {
+  "how": "callsign",
+  "src": "KTLA-DT.us_locals1",
+  "votes": 1
+ },
+ "lifetime.ca": {
+  "how": "exact",
+  "src": "Lifetime.HD.us2",
+  "votes": 3
+ },
+ "logo.us": {
+  "how": "exact",
+  "src": "Logo.us2",
+  "votes": 1
+ },
+ "magnolianetwork.ca": {
+  "how": "exact",
+  "src": "Magnolia.Network.HD.us2",
+  "votes": 1
+ },
+ "magnolianetwork.us": {
+  "how": "exact",
+  "src": "Magnolia.Network.HD.us2",
+  "votes": 3
+ },
+ "marqueesportsnetwork.us": {
+  "how": "exact",
+  "src": "Marquee.Sports.Network.HD.us2",
+  "votes": 1
+ },
+ "mgm+.us": {
+  "how": "exact",
+  "src": "MGM+.HD.us2",
+  "votes": 1
+ },
+ "mgm+hits.us": {
+  "how": "exact",
+  "src": "MGM+.Hits.HD.us2",
+  "votes": 1
+ },
+ "mgm+marquee.us": {
+  "how": "exact",
+  "src": "MGM+.Marquee.HD.us2",
+  "votes": 1
+ },
+ "mlbnetwork.us": {
+  "how": "exact",
+  "src": "MLB.Network.HD.us2",
+  "votes": 2
+ },
+ "monumentalsportsnetwork.us": {
+  "how": "exact",
+  "src": "Monumental.Sports.Network.HD.us2",
+  "votes": 1
+ },
+ "motortrend.us": {
+  "how": "exact",
+  "src": "MOTORTREND.HD.us2",
+  "votes": 3
+ },
+ "msgsportsnetzone1.us": {
+  "how": "fuzzy",
+  "src": "MSG.Sportsnet.2.HD.us2",
+  "votes": 1
+ },
+ "msnbc.us": {
+  "how": "exact",
+  "src": "MSNBC.HD.us2",
+  "votes": 3
+ },
+ "mtvlive.pt": {
+  "how": "fuzzy",
+  "src": "MTVLIVE.us2",
+  "votes": 1
+ },
+ "mtvlive.us": {
+  "how": "fuzzy",
+  "src": "TV.Land.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "mydestinationtv.us": {
+  "how": "callsign",
+  "src": "WATL-DT.us_locals1",
+  "votes": 1
+ },
+ "nationalgeographicchannel.in": {
+  "how": "exact",
+  "src": "National.Geographic.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "nba:dallasmavericks.us": {
+  "how": "callsign",
+  "src": "KUVN-DT.us_locals1",
+  "votes": 1
+ },
+ "nba:orlandomagic.us": {
+  "how": "callsign",
+  "src": "WESH-DT.us_locals1",
+  "votes": 1
+ },
+ "nbatv.us": {
+  "how": "exact",
+  "src": "NBA.TV.HD.us2",
+  "votes": 2
+ },
+ "nbcsportsbayarea.us": {
+  "how": "exact",
+  "src": "NBC.Sports.Bay.Area.HD.us2",
+  "votes": 1
+ },
+ "nbcsportsboston.us": {
+  "how": "exact",
+  "src": "NBC.Sports.Boston.HD.us2",
+  "votes": 1
+ },
+ "nbcsportscalifornia.us": {
+  "how": "exact",
+  "src": "NBC.Sports.California.SAT.us2",
+  "votes": 1
+ },
+ "news12brooklyn.us": {
+  "how": "exact",
+  "src": "News.12.Brooklyn.us2",
+  "votes": 1
+ },
+ "news12newjersey.us": {
+  "how": "exact",
+  "src": "News.12.New.Jersey.us2",
+  "votes": 1
+ },
+ "news12newyork.us": {
+  "how": "callsign",
+  "src": "WNBC-DT.us_locals1",
+  "votes": 1
+ },
+ "newskcallosangeles.us": {
+  "how": "callsign",
+  "src": "KCAL-DT.us_locals1",
+  "votes": 1
+ },
+ "newsnation.in": {
+  "how": "fuzzy",
+  "src": "NewsNation.us2",
+  "votes": 1
+ },
+ "newsnation.us": {
+  "how": "exact",
+  "src": "NewsNation.us2",
+  "votes": 1
+ },
+ "newyork1.us": {
+  "how": "callsign",
+  "src": "WNYW-DT.us_locals1",
+  "votes": 1
+ },
+ "nflnetwork.us": {
+  "how": "exact",
+  "src": "NFL.Network.HD.us2",
+  "votes": 2
+ },
+ "nflredzone.us": {
+  "how": "exact",
+  "src": "NFL.RedZone.HD.us2",
+  "votes": 1
+ },
+ "nhlnetwork.us": {
+  "how": "exact",
+  "src": "NHL.Network.HD.us2",
+  "votes": 2
+ },
+ "nickelodeon.uk": {
+  "how": "exact",
+  "src": "Nicktoons.us2",
+  "votes": 1
+ },
+ "nickjr.uk": {
+  "how": "exact",
+  "src": "Nick.Jr.HD.us2",
+  "votes": 2
+ },
+ "oneamericanews.us": {
+  "how": "fuzzy",
+  "src": "One.America.News.Network.HD.us2",
+  "votes": 1
+ },
+ "outdoorchannel.us": {
+  "how": "exact",
+  "src": "Outdoor.Channel.HD.us2",
+  "votes": 3
+ },
+ "ovation.us": {
+  "how": "exact",
+  "src": "Ovation.HD.us2",
+  "votes": 2
+ },
+ "oxygen.us": {
+  "how": "exact",
+  "src": "Oxygen.True.Crime.HD.us2",
+  "votes": 2
+ },
+ "paclosangeles.us": {
+  "how": "callsign",
+  "src": "KABC-DT.us_locals1",
+  "votes": 1
+ },
+ "paramountnetwork.us": {
+  "how": "exact",
+  "src": "Paramount.Network.HD.us2",
+  "votes": 2
+ },
+ "pix11.us": {
+  "how": "callsign",
+  "src": "WPIX-DT.us_locals1",
+  "votes": 1
+ },
+ "pixl.us": {
+  "how": "exact",
+  "src": "PixL.us2",
+  "votes": 1
+ },
+ "pop.uk": {
+  "how": "exact",
+  "src": "POP.HD.us2",
+  "votes": 3
+ },
+ "pursuitchannel.us": {
+  "how": "exact",
+  "src": "Pursuit.Channel.us2",
+  "votes": 2
+ },
+ "qvc.de": {
+  "how": "exact",
+  "src": "QVC.HD.us2",
+  "votes": 1
+ },
+ "reelzchannel.us": {
+  "how": "fuzzy",
+  "src": "ReelzChannel.HD.us2",
+  "votes": 2
+ },
+ "revolt.us": {
+  "how": "exact",
+  "src": "Revolt.HD.us2",
+  "votes": 3
+ },
+ "rfdtv.us": {
+  "how": "exact",
+  "src": "RFD.TV.HD.us2",
+  "votes": 2
+ },
+ "rootsportsnorthwest.us": {
+  "how": "exact",
+  "src": "ROOT.Sports.Northwest.HD.us2",
+  "votes": 1
+ },
+ "screenpix.us": {
+  "how": "exact",
+  "src": "ScreenPix.us2",
+  "votes": 1
+ },
+ "screenpixaction.us": {
+  "how": "exact",
+  "src": "ScreenPix.Action.us2",
+  "votes": 1
+ },
+ "screenpixvoices.us": {
+  "how": "exact",
+  "src": "ScreenPix.Voices.us2",
+  "votes": 1
+ },
+ "screenpixwesterns.us": {
+  "how": "exact",
+  "src": "ScreenPix.Westerns.us2",
+  "votes": 1
+ },
+ "secnetwork.us": {
+  "how": "exact",
+  "src": "SEC.Network.HD.us2",
+  "votes": 5
+ },
+ "shorts.us": {
+  "how": "exact",
+  "src": "Shorts.TV.us2",
+  "votes": 1
+ },
+ "showtime2.us": {
+  "how": "exact",
+  "src": "Showtime.2.HD.us2",
+  "votes": 5
+ },
+ "showtimeextreme.us": {
+  "how": "exact",
+  "src": "Showtime.Extreme.HD.us2",
+  "votes": 2
+ },
+ "showtimefamilyzone.us": {
+  "how": "fuzzy",
+  "src": "Showtime.Familyzone.HD.us2",
+  "votes": 1
+ },
+ "showtimenext.us": {
+  "how": "exact",
+  "src": "Showtime.Next.HD.us2",
+  "votes": 2
+ },
+ "showtimeshowcase.us": {
+  "how": "exact",
+  "src": "Showtime.Showcase.HD.us2",
+  "votes": 2
+ },
+ "showtimewomen.us": {
+  "how": "exact",
+  "src": "Showtime.Women.HD.us2",
+  "votes": 1
+ },
+ "shoxbet.us": {
+  "how": "exact",
+  "src": "SHO.x.BET.HD.us2",
+  "votes": 1
+ },
+ "spectrumnews-st.louis.us": {
+  "how": "callsign",
+  "src": "KMOV-DT.us_locals1",
+  "votes": 1
+ },
+ "sportsmanchannel.us": {
+  "how": "exact",
+  "src": "Sportsman.Channel.us2",
+  "votes": 1
+ },
+ "starzcinema.us": {
+  "how": "exact",
+  "src": "Starz.Cinema.HD.us2",
+  "votes": 1
+ },
+ "starzcomedy.us": {
+  "how": "exact",
+  "src": "Starz.Comedy.HD.us2",
+  "votes": 3
+ },
+ "starzedge.us": {
+  "how": "exact",
+  "src": "Starz.Edge.HD.us2",
+  "votes": 2
+ },
+ "starzencoreaction.us": {
+  "how": "exact",
+  "src": "Starz.Encore.Action.HD.us2",
+  "votes": 2
+ },
+ "starzencoreblack.us": {
+  "how": "exact",
+  "src": "Starz.Encore.Black.us2",
+  "votes": 1
+ },
+ "starzencoreclassic.us": {
+  "how": "exact",
+  "src": "Starz.Encore.Classic.us2",
+  "votes": 1
+ },
+ "starzencorefamily.us": {
+  "how": "exact",
+  "src": "Starz.Encore.Family.SD.us2",
+  "votes": 1
+ },
+ "starzencoresuspense.us": {
+  "how": "exact",
+  "src": "Starz.Encore.Suspense.us2",
+  "votes": 1
+ },
+ "starzencorewesterns.us": {
+  "how": "exact",
+  "src": "Starz.Encore.Westerns.SD.us2",
+  "votes": 2
+ },
+ "storiesamc.us": {
+  "how": "exact",
+  "src": "Stories.by.AMC.us2",
+  "votes": 1
+ },
+ "sundancetv.us": {
+  "how": "fuzzy",
+  "src": "SundanceTV.HD.us2",
+  "votes": 3
+ },
+ "syfy.de": {
+  "how": "exact",
+  "src": "Syfy.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "syfy.uk": {
+  "how": "exact",
+  "src": "Syfy.HD.(Pacific).us2",
+  "votes": 2
+ },
+ "tastemade.de": {
+  "how": "exact",
+  "src": "Tastemade.us2",
+  "votes": 1
+ },
+ "teennick.us": {
+  "how": "exact",
+  "src": "Teen.Nick.us2",
+  "votes": 1
+ },
+ "telemundo.us": {
+  "how": "callsign",
+  "src": "KVEA-DT.us_locals1",
+  "votes": 1
+ },
+ "tennischannel.us": {
+  "how": "exact",
+  "src": "Tennis.Channel.HD.us2",
+  "votes": 3
+ },
+ "theweatherchannel.us": {
+  "how": "exact",
+  "src": "The.Weather.Channel.HD.us2",
+  "votes": 2
+ },
+ "tlc.in": {
+  "how": "exact",
+  "src": "TLC.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "tlc.uk": {
+  "how": "exact",
+  "src": "TLC.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "tnt.us": {
+  "how": "exact",
+  "src": "TNT.HD.us2",
+  "votes": 2
+ },
+ "trutv.us": {
+  "how": "exact",
+  "src": "truTV.HD.(Pacific).us2",
+  "votes": 1
+ },
+ "tudn.us": {
+  "how": "exact",
+  "src": "TUDN.us2",
+  "votes": 2
+ },
+ "turnerclassicmovies.us": {
+  "how": "exact",
+  "src": "Turner.Classic.Movies.HD.us2",
+  "votes": 1
+ },
+ "tvg-id-channel172": {
+  "how": "callsign",
+  "src": "KDFI-DT.us_locals1",
+  "votes": 1
+ },
+ "tvland.us": {
+  "how": "exact",
+  "src": "TV.Land.HD.(Pacific).us2",
+  "votes": 2
+ },
+ "tvone.us": {
+  "how": "exact",
+  "src": "TV.ONE.HD.us2",
+  "votes": 1
+ },
+ "vh1.pt": {
+  "how": "exact",
+  "src": "VH1.HD.us2",
+  "votes": 1
+ },
+ "vh1.us": {
+  "how": "exact",
+  "src": "VH1.HD.us2",
+  "votes": 1
+ },
+ "vice.us": {
+  "how": "exact",
+  "src": "Vice.us2",
+  "votes": 3
+ },
+ "wetv.in": {
+  "how": "exact",
+  "src": "WE.tv.HD.us2",
+  "votes": 1
+ },
+ "willowcricket.us": {
+  "how": "exact",
+  "src": "Willow.Cricket.HD.us2",
+  "votes": 2
+ },
+ "worldfishingnetwork(us).us": {
+  "how": "exact",
+  "src": "World.Fishing.Network.HD.(US).us2",
+  "votes": 1
+ },
+ "wwenetwork.us": {
+  "how": "exact",
+  "src": "WWE.Network.us2",
+  "votes": 3
+ },
+ "yesnetwork.us": {
+  "how": "exact",
+  "src": "Yes.Network.us2",
+  "votes": 3
+ },
+ "yurviewlasvegas.us": {
+  "how": "callsign",
+  "src": "KVCW-DT.us_locals1",
+  "votes": 2
+ }
+}
