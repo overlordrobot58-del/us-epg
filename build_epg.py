@@ -126,7 +126,7 @@ def main():
     with open(os.path.join(out_dir, "index.html"), "w") as f:
         f.write("<!doctype html><meta charset=utf-8><title>US guide</title>"
                 "<h1>US guide</h1><ul><li><a href=epg.xml.gz>epg.xml.gz</a></li>"
-                "<li><a href=epg.xml>epg.xml</a></li><li><a href=status.json>status.json</a></li></ul>"
+                "<li><a href=epg.xml>epg.xml</a></li><li><a href=locals.xml.gz>locals.xml.gz</a></li><li><a href=status.json>status.json</a></li></ul>"
                 f"<pre>{json.dumps(summary, indent=1)}</pre>")
     print(json.dumps(summary, indent=1))
     print("sizes: xml %.1f MB, gz %.1f MB" % (os.path.getsize(os.path.join(out_dir, "epg.xml")) / 1e6,

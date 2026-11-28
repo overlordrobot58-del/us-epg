@@ -27,6 +27,8 @@ jobs:
           python-version: "3.12"
       - name: Build guide
         run: python build_epg.py
+      - name: Build local-station guide (by call sign)
+        run: python build_locals.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
